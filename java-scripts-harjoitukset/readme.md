@@ -12,10 +12,21 @@ Yhteensä: 12 pistettä!
 **Mod03**
 
 *Tein tehtävät:*
-- tehtävät 1 (2 piste)
+- tehtävät 1 (2 pistettä)
 - tehtävä 2 (2 pistettä)
 - tehtävä 3 (2 pistettä)
 - tehtävä 4 (2 pistettä)
 - tehtävä 5 (2 pistettä)
+
+Yhteensä: 10 pistettä!
+
+**Mod04**
+
+*Tein tehtävät:*
+- tehtävät 1 (2 pistettä)
+- tehtävä 2 (2 pistettä)
+- tehtävä 3 (2 pistettä)
+- tehtävä 4 (2 pistettä)
+- tehtävä 10 (2 pistettä)
 
 Yhteensä: 10 pistettä!
