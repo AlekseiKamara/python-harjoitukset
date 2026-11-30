@@ -30,3 +30,22 @@ Yhteensä: 10 pistettä!
 - tehtävä 10 (2 pistettä)
 
 Yhteensä: 10 pistettä!
+
+**Mod05 flask ja python**
+
+*Tein tehtävät:*
+- tehtävät 1 (4 pistettä)
+- tehtävä 3 (6 pistettä)
+
+
+Yhteensä: 10 pistettä!
+
+**Mod06**
+
+*Tein tehtävät:*
+- tehtävät 1 (2 pistettä)
+- tehtävä 2 (3 pistettä)
+- tehtävät 5 (2 pistettä)
+- tehtävä 6 (4 pistettä)
+
+Yhteensä: 11 pistettä!
